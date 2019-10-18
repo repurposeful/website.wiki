@@ -1,4 +1,4 @@
-# Resources for Repurposeful Team
+# Resources for the Repurposeful Team
 
 * Conference Bridge https://uberconference.com/repurposeful
 * Slack Channel https://repurposeful.slack.com
