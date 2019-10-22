@@ -2,15 +2,15 @@
 
 ## Website
 
-* JoinMe https://join.me/natedell1
-* Trello https://trello.com/orgrepurposeful
-* Conference Bridge https://uberconference.com/repurposeful
-* Slack Channel https://repurposeful.slack.com
-* Mailing List website@repurposeful.com
+* JoinMe https://join.me/natedell1 for group screen sharing and conference calls.
+* Trello https://trello.com/orgrepurposeful for project management
+* Conference Bridge https://uberconference.com/repurposeful backup for conference calls
+* Slack Channel https://repurposeful.slack.com for live chat
+* Mailing List website@repurposeful.com for email correspondence for website project
 
 * Website URL http://repurposeful.com
 
 ## Fieldwork
 
-* Mailing List fieldwork@repurposeful.com
-* Trello board https://trello.com/b/pvwsW516/fieldwork
+* Mailing List fieldwork@repurposeful.com for charity fieldwork email
+* Trello board https://trello.com/b/pvwsW516/fieldwork for charity fieldwork project management
