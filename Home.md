@@ -14,3 +14,5 @@
 
 * Mailing List fieldwork@repurposeful.com for charity fieldwork email
 * Trello board https://trello.com/b/pvwsW516/fieldwork for charity fieldwork project management
+
+[Spreadsheet with Website Copy](https://docs.google.com/spreadsheets/d/1QfByTk4D1zVp85TEfElC2Cckci8DqWQAHRFURHIaphk/edit?ts=5da60efb#gid=1533048889)
