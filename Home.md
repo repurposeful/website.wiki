@@ -1,13 +1,14 @@
 # Resources for the Repurposeful Team
 
-## Website
-
 * JoinMe https://join.me/natedell1 for group screen sharing and conference calls.
 * Trello https://trello.com/orgrepurposeful for project management
+* Shared Folder http://bit.ly/repurposeful-folder shared documents
 * Conference Bridge https://uberconference.com/repurposeful backup for conference calls
 * Slack Channel https://repurposeful.slack.com for live chat
-* Mailing List website@repurposeful.com for email correspondence for website project
 
+## Website
+
+* Mailing List website@repurposeful.com for email correspondence for website project
 * Website URL http://repurposeful.com
 
 ## Fieldwork
